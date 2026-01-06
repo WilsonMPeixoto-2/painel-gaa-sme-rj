@@ -1,0 +1,299 @@
+/* Estilos Globais */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4; /* Cinza claro para fundo geral */
+}
+
+/* Cabeçalho */
+header {
+    background-color: #003366; /* Azul escuro institucional */
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+header .logo {
+    height: 40px; /* Ajustar conforme necessário */
+    width: auto;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 0.9em;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo Principal (Slides) */
+main {
+    padding-top: 80px; /* Altura do cabeçalho fixo */
+    scroll-behavior: smooth; /* Para navegação suave */
+}
+
+.slide {
+    min-height: calc(100vh - 80px); /* Altura da viewport menos o cabeçalho */
+    padding: 40px 5%; /* Espaçamento interno */
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza verticalmente o conteúdo do slide */
+    box-sizing: border-box;
+}
+
+.slide:nth-child(odd) {
+    background-color: #fff; /* Fundo branco para slides ímpares */
+}
+
+.slide:nth-child(even) {
+    background-color: #e9ecef; /* Cinza bem claro para slides pares */
+}
+
+.slide-titulo {
+    background-color: #003366; /* Azul escuro para slide de título */
+    color: #fff;
+    text-align: center;
+}
+
+.slide-titulo h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+.slide-titulo .subtitulo {
+    font-size: 1.2em;
+    margin-bottom: 1em;
+}
+
+.slide-titulo .autor {
+    font-style: italic;
+}
+
+.slide-content {
+    max-width: 900px; /* Largura máxima do conteúdo */
+    margin: 0 auto; /* Centraliza horizontalmente */
+}
+
+.slide h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #003366; /* Azul escuro para títulos */
+    margin-bottom: 1em;
+    border-bottom: 2px solid #0056b3; /* Linha azul mais clara abaixo do título */
+    padding-bottom: 0.3em;
+}
+
+.slide-titulo h2 { /* Ajuste para título dentro do slide de título, se houver */
+    color: #fff;
+    border-bottom-color: #fff;
+}
+
+strong {
+    color: #0056b3; /* Azul mais claro para destaque */
+}
+
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 1em;
+}
+
+li {
+    margin-bottom: 0.5em;
+}
+
+/* Elementos Visuais Específicos */
+.elementos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.elemento-item {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.elemento-item h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #003366;
+    font-size: 1.1em;
+    margin-bottom: 0.5em;
+}
+
+.exemplo-pratico-slide {
+    background-color: #e6f7ff; /* Fundo azul claro para exemplos */
+    border-left: 5px solid #0056b3;
+}
+
+.erro-comum-slide {
+    background-color: #fffbe6; /* Fundo amarelo claro para erros comuns */
+    border-left: 5px solid #ffc107;
+}
+
+.nota-slide {
+    background-color: #f8f9fa; /* Fundo cinza claro para notas */
+    border-left: 5px solid #6c757d;
+}
+
+.colunas-iguais {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.colunas-iguais > div {
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #003366;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.slide-final {
+    background-color: #003366;
+    color: #fff;
+}
+
+.slide-final h2,
+.slide-final h3,
+.slide-final strong {
+    color: #fff;
+}
+
+.slide-final ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.slide-final a {
+    color: #90caf9; /* Azul claro para links no slide final */
+}
+
+/* Rodapé */
+footer {
+    background-color: #343a40; /* Cinza escuro */
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9em;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 0.5rem 1rem;
+    }
+
+    header nav {
+        margin-top: 0.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header nav a {
+        margin: 5px;
+    }
+
+    main {
+        padding-top: 120px; /* Ajustar altura do cabeçalho */
+    }
+
+    .slide {
+        min-height: auto; /* Altura automática em telas menores */
+        padding: 20px 5%;
+    }
+
+    .slide-titulo h1 {
+        font-size: 1.8em;
+    }
+
+    .slide h2 {
+        font-size: 1.5em;
+    }
+
+    .colunas-iguais {
+        flex-direction: column;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    tr {
+        border: 1px solid #ccc;
+        margin-bottom: 10px;
+    }
+
+    td {
+        border: none;
+        border-bottom: 1px solid #eee;
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+    }
+
+    td::before {
+        position: absolute;
+        top: 6px;
+        left: 6px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        content: attr(data-label);
+    }
+
+    /* Adicionar data-label nos TDs do HTML ou via JS para a tabela responsiva funcionar */
+    /* Exemplo: <td data-label="Elemento">Competência</td> */
+}
+

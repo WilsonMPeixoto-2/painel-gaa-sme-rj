@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel da E/SUBG/GAA & Centro Arquivístico - SME-RJ 2025</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de Progresso de Leitura -->
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <!-- Cabeçalho -->
+    <header id="mainHeader">
+        <div class="container">
+            <img src="images/logo_sme_rj.png" alt="Logo SME-RJ" class="logo">
+            <div class="header-title">
+                <h1>Painel da Gerência de Atividades Administrativas & Centro Arquivístico</h1>
+                <span style="font-size: 0.8rem; opacity: 0.8;">Subsecretaria da Gestão - E/SUBG 2025</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰ Menu</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active">Início</a></li>
+                    <li><a href="guia_atos.html">Guia: Atos Administrativos</a></li>
+                    <li><a href="guia_certidao.html">Guia: Certidão de Inteiro Teor</a></li>
+                    <li><a href="apresentacao_atos.html">Apresentação: Atos Administrativos</a></li>
+                    <li><a href="apresentacao_certidao.html">Apresentação: Certidão de Inteiro Teor</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Barra de Controles -->
+    <div class="controls-bar">
+        <div class="container">
+            <button class="control-btn" id="toggleTheme" title="Alternar modo claro/escuro">
+                🌙 Modo Escuro
+            </button>
+            <button class="control-btn" id="printPage" title="Imprimir página">
+                🖨️ Imprimir
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Bem-vindo ao Painel de Guias e Materiais Institucionais</h2>
+            <p>Este portal reúne materiais de apoio e orientação sobre procedimentos administrativos importantes da E/SUBG/GAA & Centro Arquivístico da Secretaria Municipal de Educação do Rio de Janeiro.</p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Guias Completos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Apresentações</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Elementos de Validade</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2025</span>
+                    <span class="stat-label">Atualizado</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        <div class="container">
+            <!-- Seção de Materiais -->
+            <section class="materials-section">
+                <h3>Materiais Disponíveis</h3>
+                
+                <div class="materials-grid">
+                    <!-- Card: Guias Completos -->
+                    <div class="material-card">
+                        <div class="material-card-header">
+                            <div class="material-card-icon">📚</div>
+                            <h4>Guias Completos</h4>
+                        </div>
+                        <div class="material-card-body">
+                            <p>Documentos detalhados com orientações completas sobre procedimentos administrativos essenciais.</p>
+                            <ul class="material-list">
+                                <li>
+                                    <a href="guia_atos.html">
+                                        Guia de Atos Administrativos: Requisitos e Características Essenciais
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="guia_certidao.html">
+                                        Guia de Solicitação de Certidão de Inteiro Teor
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card: Apresentações -->
+                    <div class="material-card">
+                        <div class="material-card-header">
+                            <div class="material-card-icon">📊</div>
+                            <h4>Apresentações</h4>
+                        </div>
+                        <div class="material-card-body">
+                            <p>Materiais visuais para capacitação e treinamento sobre temas administrativos importantes.</p>
+                            <ul class="material-list">
+                                <li>
+                                    <a href="apresentacao_atos.html">
+                                        Apresentação: Atos Administrativos
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="apresentacao_certidao.html">
+                                        Apresentação: Certidão de Inteiro Teor
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Elementos de Validade dos Atos Administrativos -->
+            <section class="infographic-section">
+                <h3>Os 5 Elementos de Validade dos Atos Administrativos</h3>
+                <p style="text-align: center; max-width: 700px; margin: 0 auto;">Conheça os requisitos essenciais que todo ato administrativo deve atender para ser considerado válido e produzir efeitos jurídicos.</p>
+                
+                <div class="elements-grid">
+                    <div class="element-card">
+                        <div class="element-card-icon">👤</div>
+                        <h5>Competência</h5>
+                        <p>Poder legal atribuído ao agente público para praticar o ato.</p>
+                    </div>
+                    <div class="element-card">
+                        <div class="element-card-icon">🎯</div>
+                        <h5>Finalidade</h5>
+                        <p>Objetivo de interesse público que o ato deve alcançar.</p>
+                    </div>
+                    <div class="element-card">
+                        <div class="element-card-icon">📝</div>
+                        <h5>Forma</h5>
+                        <p>Modo de exteriorização do ato conforme a lei.</p>
+                    </div>
+                    <div class="element-card">
+                        <div class="element-card-icon">💡</div>
+                        <h5>Motivo</h5>
+                        <p>Situação de fato e de direito que justifica o ato.</p>
+                    </div>
+                    <div class="element-card">
+                        <div class="element-card-icon">📋</div>
+                        <h5>Objeto</h5>
+                        <p>Conteúdo do ato, aquilo que ele determina ou declara.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção: Destaques -->
+            <section class="materials-section">
+                <h3>Destaques e Orientações</h3>
+                
+                <div class="highlight-box tip">
+                    <div class="highlight-box-icon">💡</div>
+                    <div class="highlight-box-content">
+                        <h5>Dica Importante</h5>
+                        <p>Antes de elaborar qualquer ato administrativo, verifique sempre se você possui competência legal para praticá-lo e se está seguindo a forma prescrita em lei.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box info">
+                    <div class="highlight-box-icon">ℹ️</div>
+                    <div class="highlight-box-content">
+                        <h5>Sobre a Certidão de Inteiro Teor</h5>
+                        <p>A certidão de inteiro teor é um documento que reproduz fielmente o conteúdo de um documento arquivado, sendo essencial para comprovação de informações oficiais.</p>
+                    </div>
+                </div>
+
+                <div class="highlight-box warning">
+                    <div class="highlight-box-icon">⚠️</div>
+                    <div class="highlight-box-content">
+                        <h5>Atenção</h5>
+                        <p>Atos administrativos praticados sem observância dos requisitos de validade podem ser anulados pela própria Administração ou pelo Poder Judiciário.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre</h4>
+                    <p>Painel de Guias e Materiais Institucionais da Gerência de Atividades Administrativas & Centro Arquivístico.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <p><a href="guia_atos.html">Guia de Atos Administrativos</a></p>
+                    <p><a href="guia_certidao.html">Guia de Certidão de Inteiro Teor</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>E/SUBG/GAA - Subsecretaria da Gestão</p>
+                    <p>Secretaria Municipal de Educação do Rio de Janeiro</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Secretaria Municipal de Educação do Rio de Janeiro - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="backToTop" title="Voltar ao topo">↑</button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

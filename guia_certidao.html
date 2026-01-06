@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia: Certidão de Inteiro Teor - SME RJ 2025</title>
+    <link rel="stylesheet" href="css/style.css"> <!-- Link to site's CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="content-page" id="top">
+    <header id="mainHeader">
+        <div class="container">
+            <img src="images/logo_sme_rj.png" alt="Logo SME-RJ" class="logo">
+            <div class="header-title"><h1>Painel da Gerência de Atividades Administrativas & Centro Arquivístico</h1><span style="font-size: 0.8rem; opacity: 0.8;">Subsecretaria da Gestão - E/SUBG 2025</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="guia_atos.html">Guia: Atos Administrativos</a></li>
+                    <li><a href="guia_certidao.html">Guia: Certidão de Inteiro Teor</a></li>
+                    <li><a href="apresentacao_atos.html">Apresentação: Atos Administrativos</a></li>
+                    <li><a href="apresentacao_certidao.html">Apresentação: Certidão de Inteiro Teor</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Barra de Controles -->
+    <div class="controls-bar">
+        <div class="container">
+            <button class="control-btn" id="toggleTheme" title="Alternar modo claro/escuro">
+                🌙 Modo Escuro
+            </button>
+            <button class="control-btn" id="printPage" title="Imprimir página">
+                🖨️ Imprimir
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <!-- Content from /home/ubuntu/guia_certidao_inteiro_teor/index.html goes here -->
+            <!-- Note: Header/Capa from original guide is omitted as site has its own header -->
+            <nav class="sumario">
+                <h2>Sumário Interativo</h2>
+                <ul>
+                    <li><a href="#apresentacao">1. Apresentação</a></li>
+                    <li><a href="#fundamento">2. Fundamento Normativo</a></li>
+                    <li><a href="#conceitos">3. Conceitos Fundamentais</a></li>
+                    <li><a href="#procedimento">4. Procedimento Operacional -- Etapas Detalhadas</a>
+                        <ul>
+                            <li><a href="#recebimento">4.1 Recebimento do Pedido</a></li>
+                            <li><a href="#analise">4.2 Análise da Solicitação</a></li>
+                            <li><a href="#classificacao">4.3 Classificação do Pedido</a></li>
+                            <li><a href="#emissao">4.4 Emissão da Certidão</a></li>
+                            <li><a href="#entrega">4.5 Entrega e Encerramento</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#fluxo">5. Fluxo Institucional na SME-RJ e Procedimentos Específicos</a>
+                        <ul>
+                            <li><a href="#canais">5.1 Canais Oficiais para Solicitação da CIT</a></li>
+                            <li><a href="#documentacao">5.2 Documentação Necessária</a></li>
+                            <li><a href="#preenchimento">5.3 Preenchimento do Requerimento</a></li>
+                            <li><a href="#instrucao">5.4 Instrução e Digitalização dos Documentos</a></li>
+                            <li><a href="#producao">5.5 Produção da CIT pelo Centro Arquivístico</a></li>
+                            <li><a href="#finalizacao">5.6 Finalização do Processo</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#instrumentos">6. Instrumentos de Apoio</a>
+                         <ul>
+                            <li><a href="#despacho_analise">6.1 Modelo de Despacho de Análise Técnica</a></li>
+                            <li><a href="#nota_explicativa">6.2 Modelo de Nota Explicativa</a></li>
+                            <li><a href="#comunicacao_requerente">6.3 Modelo de Comunicação ao Requerente</a></li>
+                            <li><a href="#checklist">6.4 Checklist Operacional de Conferência</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#recomendacoes">7. Recomendações Finais</a></li>
+                </ul>
+            </nav>
+
+            <a href="docs/guia_certidao_inteiro_teor.pdf" download class="download-pdf">Baixar Guia em PDF</a>
+
+            <div class="conteudo-principal">
+                <section id="apresentacao">
+                    <h2>1. Apresentação</h2>
+                    <p>Este manual tem por finalidade orientar, de forma sistematizada e segura, os servidores da Secretaria Municipal de Educação do Rio de Janeiro (SME-RJ) quanto aos procedimentos relacionados à solicitação, análise, emissão e entrega de <strong>Certidões de Inteiro Teor</strong>. Fundamentado em legislação federal, municipal e em boas práticas administrativas, o documento busca promover a <strong>uniformidade</strong> <strong>de condutas</strong>, garantir a <strong>legalidade</strong> <strong>dos atos</strong> praticados e assegurar os direitos de acesso à informação e à proteção de dados pessoais.</p>
+                    <p><strong>O público-alvo</strong> são os servidores públicos que atuam no atendimento ao cidadão, no recebimento de pedidos, no manuseio de processos administrativos e na tomada de decisão sobre emissão de certidões, especialmente aqueles lotados na Subsecretaria de Gestão, na Controladoria Interna e nas unidades escolares.</p>
+                </section>
+
+                <section id="fundamento">
+                    <h2>2. Fundamento Normativo</h2>
+                    <p>O direito à certidão decorre de diversos diplomas legais, sendo os principais:</p>
+                    <ul>
+                        <li><strong>Constituição Federal (art. 5º, XXXIV, "b" e LXXVIII)</strong> -- assegura a todos o direito de obter certidões em repartições públicas.</li>
+                        <li><strong>Lei de Acesso à Informação (Lei nº 12.527/2011)</strong> -- regula o acesso a informações públicas e impõe à Administração a obrigação de disponibilizar documentos não sigilosos.</li>
+                        <li><strong>Lei Geral de Proteção de Dados (Lei nº 13.709/2018)</strong> -- impõe limites ao tratamento de dados pessoais, incluindo divulgação em certidões.</li>
+                        <li><strong>Lei Orgânica do Município do Rio de Janeiro (art. 167, §4º)</strong> -- assegura ao cidadão o direito à certidão e à cópia de documentos públicos.</li>
+                        <li><strong>Decretos Municipais</strong>: nº 5.828/1986, 13.150/1994, 14.979/1996, 25.192/2005, 38.256/2014, 35.606/2012, 35.793/2012, 35.815/2012, 35.885/2012 e 44.745/2018.</li>
+                        <li><strong>Resoluções CGM</strong>: nº 1.749/2021 (PAR e PAD), nº 70/2013 e nº 82/2016 (reprodução de documentos e custos).</li>
+                    </ul>
+                    <div class="caixa-destaque" style="background-color: #e0f7fa; border-left-color: #00796b;">
+                         <p><strong>Todas as normas supracitadas devem ser interpretadas de forma harmônica, observando-se o princípio da supremacia do interesse público e os direitos fundamentais da pessoa humana.</strong></p>
+                    </div>
+                </section>
+
+                <section id="conceitos">
+                    <h2>3. Conceitos Fundamentais</h2>
+                    <ul>
+                        <li><strong>Certidão de Inteiro Teor</strong>: é a reprodução fidedigna de todos os atos ou peças processuais constantes de um processo administrativo ou documento oficial, podendo ser integral ou parcial, quando houver fundamento legal para a omissão.</li>
+                        <li><strong>Dados Pessoais</strong>: informações que identifiquem uma pessoa natural (nome, CPF, endereço, etc.).</li>
+                        <li><strong>Dados Sensíveis</strong>: informações sobre origem racial ou étnica, convicção religiosa, opinião política, saúde, vida sexual, dado genético ou biométrico.</li>
+                        <li><strong>Interesse Legítimo</strong>: direito de acesso vinculado à necessidade de defesa de um direito ou esclarecimento de fato relevante.</li>
+                        <li><strong>Emissão Integral</strong>: quando não há dados protegidos ou impedimento legal.</li>
+                        <li><strong>Emissão Parcial</strong>: quando há necessidade de anonimizar informações de terceiros.</li>
+                        <li><strong>Negativa de Emissão</strong>: quando não houver legitimidade, justificativa ou o pedido envolver sigilo legal.</li>
+                        <li><strong>Encaminhamento para Instância Superior</strong>: quando a complexidade do caso exigir interpretação normativa pela autoridade superior (ex. Subcontrolador de Corregedoria).</li>
+                    </ul>
+                </section>
+
+                <section id="procedimento">
+                    <h2>4. Procedimento Operacional -- Etapas Detalhadas</h2>
+                    <p>Esta seção detalha o passo a passo necessário para garantir o correto recebimento, análise e emissão das Certidões de Inteiro Teor (CIT) no âmbito da SME-RJ, observando os fundamentos legais e os princípios da publicidade, eficiência, motivação e proteção de dados.</p>
+                    
+                    <article id="recebimento">
+                        <h3>4.1 Recebimento do Pedido</h3>
+                        <p>O servidor responsável deve conferir:</p>
+                        <ul>
+                            <li>Preenchimento completo do formulário de solicitação;</li>
+                            <li>Identificação clara do requerente e dos dados de contato;</li>
+                            <li>Descrição do documento ou processo requerido;</li>
+                            <li>Justificativa de interesse público ou pessoal;</li>
+                            <li>Assinatura e data.</li>
+                        </ul>
+                        <p>Em caso de ausências ou erros, deve-se comunicar imediatamente ao requerente por meio de resposta formal, solicitando a devida correção ou complementação, nos termos do art. 10, §1º da Lei de Acesso à Informação. A ausência de dados essenciais pode comprometer a tramitação do pedido e deverá ser registrada nos autos.</p>
+                    </article>
+                    
+                    <article id="analise">
+                        <h3>4.2 Análise da Solicitação</h3>
+                        <p>Após o recebimento do pedido, o servidor deve:</p>
+                        <ul>
+                            <li>Verificar se o documento/processo existe e está disponível;</li>
+                            <li>Analisar se o requerente tem legitimidade para o acesso;</li>
+                            <li>Avaliar a presença de dados pessoais e/ou sensíveis de terceiros;</li>
+                            <li>Aplicar os princípios da LGPD e da LAI, resguardando o sigilo sempre que exigido;</li>
+                            <li>Registrar tecnicamente o parecer da análise com base normativa.</li>
+                        </ul>
+                        <div class="caixa-destaque" style="background-color: #fff3e0; border-left-color: #ff9800;">
+                            <p>É fundamental que a análise leve em consideração o equilíbrio entre o direito de acesso à informação (art. 5º, XXXIV da CF) e o direito à intimidade e proteção de dados pessoais (art. 5º, X da CF, LGPD e art. 31 da LAI).</p>
+                        </div>
+                    </article>
+                    
+                    <article id="classificacao">
+                         <h3>4.3 Classificação do Pedido</h3>
+                         <p>A classificação será feita com base na análise realizada e nas diretrizes legais. O servidor deverá indicar expressamente, com <strong>motivação técnica e jurídica</strong>, uma das quatro alternativas abaixo:</p>
+                         <ul>
+                            <li><strong>Emissão Integral</strong>: quando todos os requisitos legais estão presentes e não há dados sigilosos;</li>
+                            <li><strong>Emissão Parcial</strong>: quando há necessidade de omissão de informações sensíveis de terceiros, mediante justificativa;</li>
+                            <li><strong>Negativa de Emissão</strong>: quando ausente interesse legítimo, a documentação estiver incompleta ou o pedido for abusivo ou incompatível com as normas vigentes;</li>
+                            <li><strong>Encaminhamento à Instância Superior</strong>: quando houver dúvida razoável, o caso será remetido à instância hierarquicamente superior para deliberação, como a Subcontroladoria de Corregedoria ou órgão jurídico competente.</li>
+                         </ul>
+                    </article>
+
+                    <article id="emissao">
+                         <h3>4.4 Emissão da Certidão</h3>
+                         <p>A certidão deverá ser emitida com observância dos seguintes parâmetros:</p>
+                         <ul>
+                            <li>Redação clara, formal, objetiva e impessoal;</li>
+                            <li>Identificação completa do processo/documento (número, unidade, datas relevantes);</li>
+                            <li>Indicação explícita das peças, páginas ou informações certificadas;</li>
+                            <li>Assinatura digital do servidor competente, conforme delegação;</li>
+                            <li>Inclusão de nota explicativa quando houver emissão parcial, fundamentando a omissão de trechos com base na LGPD e na LAI.</li>
+                         </ul>
+                         <p>O modelo textual da certidão deve seguir padrão da SME-RJ, podendo ser adaptado para a situação específica, desde que mantida a fidelidade ao conteúdo original e respeitado o dever de fundamentação administrativa.</p>
+                    </article>
+
+                    <article id="entrega">
+                         <h3>4.5 Entrega e Encerramento</h3>
+                         <p>Finalizado o processo de análise e emissão:</p>
+                         <ul>
+                            <li>A certidão será disponibilizada ao requerente, preferencialmente em formato digital, por e-mail institucional ou via sistema eletrônico;</li>
+                            <li>Deve haver registro da entrega no sistema Processo.Rio, indicando data, forma de envio e confirmação de recebimento;</li>
+                            <li>O processo será encerrado com despacho de conclusão e arquivamento formal dos autos, conforme orientação da unidade de origem;</li>
+                            <li>No caso de processos físicos, recomenda-se registrar manualmente no documento que a certidão foi emitida, anotando data e servidor responsável.</li>
+                         </ul>
+                         <div class="caixa-destaque" style="background-color: #e8f5e9; border-left-color: #4caf50;">
+                            <p>Todos os atos praticados devem estar devidamente registrados, com clareza, consistência e respaldo legal, assegurando rastreabilidade e responsabilidade administrativa.</p>
+                         </div>
+                    </article>
+                </section>
+
+                <section id="fluxo">
+                    <h2>5. Fluxo Institucional na SME-RJ e Procedimentos Específicos</h2>
+                    <p>Esta seção estabelece o fluxo padronizado para atendimento de pedidos de Certidão de Inteiro Teor (CIT) no âmbito da SME-RJ, conforme normativas internas e a Circular E/SUBG/GAA/CA nº 1/2025.</p>
+
+                    <article id="canais">
+                        <h3>5.1 Canais Oficiais para Solicitação da CIT</h3>
+                        <p>As solicitações de CIT devem ser formalizadas preferencialmente via sistema Processo.Rio, por meio dos seguintes canais, conforme o perfil do requerente:</p>
+                        <ul>
+                            <li><strong>Servidores da SME</strong>: protocolam diretamente no Processo.Rio pelas Coordenadorias Regionais de Educação (CREs) ou pela sede administrativa da SME.</li>
+                            <li><strong>Responsáveis legais</strong> por alunos da rede municipal: podem utilizar o protocolo da CRE, o canal 1746 da Prefeitura, ou o portal Carioca Digital.</li>
+                            <li><strong>Pessoas físicas ou jurídicas externas</strong>: devem enviar o pedido via protocolo geral da SME, e-mail institucional (centroarqsme@rioeduca.net), canal 1746 ou Carioca Digital.</li>
+                        </ul>
+                        <p>Todos os pedidos devem ser <strong>obrigatoriamente convertidos em processos administrativos</strong>, preferencialmente organizados por unidade de lotação (ex.: por escola ou por setor da SME).</p>
+                    </article>
+
+                    <article id="documentacao">
+                        <h3>5.2 Documentação Necessária</h3>
+                        <p>O pedido deverá estar acompanhado de:</p>
+                        <ul>
+                            <li>Requerimento assinado, com nome completo, CPF, telefone e e-mail;</li>
+                            <li>Documento de identidade com foto;</li>
+                            <li>Quando se tratar de pessoa jurídica, anexar também:
+                                <ul>
+                                    <li>Contrato social ou documento de constituição;</li>
+                                    <li>Procuração ou documento que comprove a representação legal;</li>
+                                    <li>Documento oficial de identidade do representante.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article id="preenchimento">
+                        <h3>5.3 Preenchimento do Requerimento</h3>
+                        <p>O requerimento deve ser preenchido de forma legível, com atenção aos seguintes aspectos:</p>
+                        <ul>
+                            <li>Todos os campos obrigatórios devem estar preenchidos;</li>
+                            <li>A justificativa deve ser clara e diretamente relacionada ao interesse do requerente;</li>
+                            <li>A indicação de e-mail é obrigatória para o envio da certidão digital.</li>
+                        </ul>
+                    </article>
+
+                    <article id="instrucao">
+                        <h3>5.4 Instrução e Digitalização dos Documentos</h3>
+                        <p>A unidade que receber o pedido (CRE ou setor da SME) deve:</p>
+                        <ul>
+                            <li>Autuar o processo no sistema Processo.Rio;</li>
+                            <li>Digitalizar todos os documentos apresentados pelo requerente;</li>
+                            <li>Incluir despacho inicial de encaminhamento ao Centro Arquivístico (E/SUBG/GAA/CA).</li>
+                        </ul>
+                    </article>
+
+                    <article id="producao">
+                        <h3>5.5 Produção da CIT pelo Centro Arquivístico</h3>
+                        <p>O Centro Arquivístico (CA) é o setor responsável pela análise técnica e produção da CIT. Ao receber o processo, o CA deverá:</p>
+                        <ul>
+                            <li>Realizar a análise detalhada conforme item 4.2;</li>
+                            <li>Classificar o pedido conforme item 4.3;</li>
+                            <li>Elaborar a minuta da certidão (integral ou parcial) ou da comunicação de negativa/encaminhamento;</li>
+                            <li>Submeter a minuta à aprovação da chefia imediata;</li>
+                            <li>Após aprovação, emitir a certidão ou comunicação final com assinatura digital.</li>
+                        </ul>
+                    </article>
+
+                    <article id="finalizacao">
+                        <h3>5.6 Finalização do Processo</h3>
+                        <p>Após a emissão pelo CA:</p>
+                        <ul>
+                            <li>O documento final (certidão ou comunicação) será anexado ao processo no Processo.Rio;</li>
+                            <li>O processo será devolvido à unidade de origem (CRE ou setor) para ciência e envio ao requerente;</li>
+                            <li>A unidade de origem realizará o envio por e-mail e registrará a conclusão no sistema;</li>
+                            <li>O processo será então arquivado pela unidade de origem.</li>
+                        </ul>
+                        <div class="caixa-destaque" style="background-color: #fce4ec; border-left-color: #e91e63;">
+                            <p><strong>Atenção:</strong> O prazo legal para resposta ao pedido de certidão é de 15 dias, prorrogável por mais 10 dias mediante justificativa (art. 116 da Lei Orgânica Municipal). O cumprimento deste prazo é essencial.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section id="instrumentos">
+                    <h2>6. Instrumentos de Apoio</h2>
+                    <p>Para auxiliar os servidores na aplicação deste manual, são disponibilizados modelos referenciais que podem ser adaptados conforme a necessidade específica de cada caso.</p>
+
+                    <article id="despacho_analise">
+                        <h3>6.1 Modelo de Despacho de Análise Técnica (a ser incluído no processo pelo CA)</h3>
+                        <pre><code>
+DESPACHO E/SUBG/GAA/CA Nº [Número]/[Ano]
+
+Processo nº: [Número do Processo]
+Interessado: [Nome do Requerente]
+Assunto: Análise de Pedido de Certidão de Inteiro Teor
+
+1. Trata-se de pedido de Certidão de Inteiro Teor do [Documento/Processo Solicitado], formulado por [Nome do Requerente], CPF nº [CPF], conforme requerimento de fls. [Número].
+
+2. Após análise da documentação e do conteúdo solicitado, verificou-se que [Descrever brevemente a análise: legitimidade, presença de dados sensíveis, etc.].
+
+3. Com base no art. [Citar artigo da LAI, LGPD ou outra norma], e considerando [Justificativa técnica], opino pela [Emissão Integral / Emissão Parcial / Negativa de Emissão / Encaminhamento à Instância Superior].
+
+4. [Se Emissão Parcial]: Sugere-se a omissão das seguintes informações [Listar informações a serem omitidas] para resguardar dados pessoais de terceiros, conforme Nota Explicativa anexa.
+
+5. [Se Negativa]: A negativa se justifica por [Explicar o motivo: falta de legitimidade, pedido genérico, sigilo legal, etc.].
+
+6. [Se Encaminhamento]: Encaminhe-se à [Nome da Instância Superior] para análise e deliberação, dada a complexidade/dúvida quanto a [Descrever a dúvida].
+
+7. S.M.J., submeto à apreciação superior.
+
+Rio de Janeiro, [Data]
+
+[Assinatura Digital do Servidor do CA]
+[Nome e Matrícula]
+                        </code></pre>
+                    </article>
+
+                    <article id="nota_explicativa">
+                        <h3>6.2 Modelo de Nota Explicativa (para acompanhar Certidão Parcial)</h3>
+                        <pre><code>
+NOTA EXPLICATIVA
+
+Referente à Certidão de Inteiro Teor Parcial emitida no Processo nº [Número do Processo]
+
+Em atenção ao pedido de Certidão de Inteiro Teor formulado por [Nome do Requerente], informamos que a presente certidão foi emitida de forma parcial.
+
+A omissão de trechos/informações [Especificar quais, ex: nomes de terceiros, dados de saúde] decorre da necessidade de proteger dados pessoais e/ou sensíveis de terceiros não diretamente relacionados ao objeto principal da solicitação, em conformidade com o disposto no art. 31 da Lei Federal nº 12.527/2011 (Lei de Acesso à Informação) e nos princípios da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
+
+A Administração Pública tem o dever de equilibrar o direito de acesso à informação com a proteção da intimidade, da vida privada, da honra e da imagem das pessoas.
+
+Rio de Janeiro, [Data]
+
+[Assinatura Digital do Servidor Competente]
+[Nome e Cargo]
+                        </code></pre>
+                    </article>
+
+                    <article id="comunicacao_requerente">
+                        <h3>6.3 Modelo de Comunicação ao Requerente (para Negativa ou Solicitação de Complementação)</h3>
+                        <pre><code>
+COMUNICAÇÃO Nº [Número]/[Ano] - [Setor Emitente]
+
+Processo nº: [Número do Processo]
+Interessado: [Nome do Requerente]
+Assunto: Resposta ao Pedido de Certidão de Inteiro Teor
+
+Prezado(a) Senhor(a) [Nome do Requerente],
+
+Em resposta ao seu pedido de Certidão de Inteiro Teor referente ao [Documento/Processo Solicitado], protocolado sob o nº [Número do Processo], informamos que:
+
+[Opção 1: Negativa]
+O pedido foi indeferido pelos seguintes motivos: [Explicar claramente a razão da negativa, com base legal. Ex: Falta de legitimidade, pedido genérico, informação sigilosa conforme Lei X, art. Y]. Cabe recurso desta decisão no prazo de 10 dias, a contar do recebimento desta comunicação, nos termos do art. 15 da Lei nº 12.527/2011.
+
+[Opção 2: Complementação]
+Verificamos que a solicitação necessita de complementação/correção para prosseguimento. Solicitamos a V.Sa. que, no prazo de [Prazo], apresente/corrija [Indicar o que falta ou precisa ser corrigido. Ex: documento de identidade, justificativa detalhada, etc.], sob pena de arquivamento do pedido.
+
+Atenciosamente,
+
+Rio de Janeiro, [Data]
+
+[Assinatura Digital do Servidor Competente]
+[Nome e Cargo]
+                        </code></pre>
+                    </article>
+
+                    <article id="checklist">
+                        <h3>6.4 Checklist Operacional de Conferência</h3>
+                        <p>Este checklist pode ser usado pelo servidor para verificar as etapas antes de finalizar o processo:</p>
+                        <ul>
+                            <li>[ ] Requerimento recebido e completo?</li>
+                            <li>[ ] Documentação do requerente conferida (identidade, representação, etc.)?</li>
+                            <li>[ ] Processo autuado corretamente no Processo.Rio?</li>
+                            <li>[ ] Análise técnica realizada (legitimidade, dados sensíveis)?</li>
+                            <li>[ ] Despacho de análise fundamentado incluído nos autos?</li>
+                            <li>[ ] Classificação do pedido (Integral, Parcial, Negativa, Encaminhamento) definida?</li>
+                            <li>[ ] Minuta da certidão/comunicação elaborada?</li>
+                            <li>[ ] [Se Parcial] Nota Explicativa elaborada?</li>
+                            <li>[ ] Documento final aprovado pela chefia?</li>
+                            <li>[ ] Documento final assinado digitalmente?</li>
+                            <li>[ ] Documento final anexado ao Processo.Rio?</li>
+                            <li>[ ] Processo devolvido à unidade de origem (se aplicável)?</li>
+                            <li>[ ] Envio ao requerente realizado e registrado?</li>
+                            <li>[ ] Processo encerrado e arquivado?</li>
+                        </ul>
+                    </article>
+                </section>
+
+                <section id="recomendacoes">
+                    <h2>7. Recomendações Finais</h2>
+                    <ul>
+                        <li><strong>Capacitação Contínua</strong>: Mantenha-se atualizado sobre a legislação de acesso à informação, proteção de dados e normas internas da SME-RJ.</li>
+                        <li><strong>Consulta à Chefia/Jurídico</strong>: Em caso de dúvidas complexas, não hesite em consultar a chefia imediata ou a assessoria jurídica.</li>
+                        <li><strong>Padronização</strong>: Utilize os modelos e fluxos definidos neste manual para garantir uniformidade.</li>
+                        <li><strong>Registro Completo</strong>: Documente todas as etapas e decisões no sistema Processo.Rio.</li>
+                        <li><strong>Foco no Cidadão</strong>: Lembre-se que o serviço visa atender a um direito do cidadão, buscando sempre a eficiência e a legalidade.</li>
+                    </ul>
+                    <p>A correta aplicação deste manual contribuirá para a segurança jurídica dos atos da SME-RJ e para a garantia dos direitos dos cidadãos.</p>
+                </section>
+            </div> <!-- End .conteudo-principal -->
+
+            <a href="#top" class="back-to-top">Voltar ao Topo</a>
+
+        </div> <!-- End .container -->
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Secretaria Municipal de Educação do Rio de Janeiro - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script para navegação suave (opcional) -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetElement = document.querySelector(this.getAttribute('href'));
+                if(targetElement){
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="backToTop" title="Voltar ao topo">↑</button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
+
